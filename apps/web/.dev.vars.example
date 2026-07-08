@@ -1,0 +1,12 @@
+# apps/web/.dev.vars — local-only SECRET bindings for the Worker runtime (`vite dev`).
+# Copy to `apps/web/.dev.vars` and fill in. Never commit the real file.
+#
+# These are the ONLY two bindings the app needs. The auth base URL and trusted
+# origins are derived from each request at runtime (see packages/auth), so there
+# is nothing else to configure for local dev.
+
+# Postgres connection string (same DB as apps/web/.env).
+DATABASE_URL="postgresql://user:password@host/db?sslmode=require"
+
+# Better-Auth signing secret. Generate one with: openssl rand -base64 32
+BETTER_AUTH_SECRET="change-me"

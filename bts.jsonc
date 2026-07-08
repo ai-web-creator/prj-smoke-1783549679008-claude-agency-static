@@ -1,0 +1,31 @@
+// Better-T-Stack
+//
+// Website: https://www.better-t-stack.dev/
+// Stack Builder: https://www.better-t-stack.dev/new
+// Analytics: https://www.better-t-stack.dev/analytics
+// Showcase: https://www.better-t-stack.dev/showcase
+// Sponsor: https://github.com/sponsors/AmanVarshney01
+//
+// Add new addons with: pnpm dlx create-better-t-stack add
+// This file is safe to delete
+
+{
+  "$schema": "https://r2.better-t-stack.dev/schema.json",
+  "version": "3.31.1",
+  "createdAt": "2026-06-06T07:59:36.386Z",
+  "reproducibleCommand": "pnpm create better-t-stack@latest template-cloudflare --frontend tanstack-start native-uniwind --backend self --runtime none --database postgres --orm drizzle --api orpc --auth better-auth --payments none --addons turborepo oxlint evlog skills mcp --examples todo --db-setup neon --web-deploy cloudflare --server-deploy none --git --package-manager pnpm --install",
+  "database": "postgres",
+  "orm": "drizzle",
+  "backend": "self",
+  "runtime": "none",
+  "frontend": ["tanstack-start", "native-uniwind"],
+  "addons": ["turborepo", "oxlint", "evlog", "skills", "mcp"],
+  "examples": ["todo"],
+  "auth": "better-auth",
+  "payments": "none",
+  "packageManager": "pnpm",
+  "dbSetup": "neon",
+  "api": "orpc",
+  "webDeploy": "cloudflare",
+  "serverDeploy": "none",
+}

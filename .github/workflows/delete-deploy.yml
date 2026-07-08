@@ -1,0 +1,80 @@
+name: Delete deploy (wrangler worker)
+
+# Manual, permanent teardown of the production Worker. DELETES the script from
+# Cloudflare entirely (not just its routing — for a reversible kill-switch use
+# emergency-shutdown.yml instead).
+#
+# Target: production Worker "template-agency-web" (the scaffold renames this
+# marker to the project's worker name, e.g. prj-10042-acme-claude-web).
+# Does NOT touch PR preview Workers (torn down by pr-preview.yml on close).
+#
+# The GitHub repo itself is NOT deleted — only the Cloudflare Worker.
+#
+# Required secrets:
+#   CF_API_TOKEN   - needs "Workers Scripts:Edit" on the account
+#   ACCOUNT_ID
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'Type "yes" to confirm permanent deletion'
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: delete-deploy
+  cancel-in-progress: false
+
+jobs:
+  delete:
+    if: github.event.inputs.confirm == 'yes'
+    runs-on: ubuntu-latest
+    env:
+      SCRIPT: template-agency-web
+      ACCOUNT_ID: ${{ secrets.ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+    steps:
+      - name: Sanity check — refuse to delete a preview worker by mistake
+        run: |
+          if [[ -z "${SCRIPT}" || "${SCRIPT}" =~ -pr-[0-9]+$ ]]; then
+            echo "Refusing to run: SCRIPT='${SCRIPT}' is empty or a preview pattern."
+            exit 1
+          fi
+
+      - name: Delete the Worker script
+        run: |
+          set -euo pipefail
+          echo "→ Deleting Worker ${SCRIPT}"
+          status=$(curl -s -o /tmp/resp.json -w "%{http_code}" -X DELETE \
+            "https://api.cloudflare.com/client/v4/accounts/${ACCOUNT_ID}/workers/scripts/${SCRIPT}?force=true" \
+            -H "Authorization: Bearer ${CF_API_TOKEN}")
+          cat /tmp/resp.json; echo ""
+          # 200 = deleted; 404 = already gone (idempotent success).
+          if [[ "$status" != "200" && "$status" != "404" ]]; then
+            echo "Delete failed for ${SCRIPT}: HTTP $status"
+            exit 1
+          fi
+          echo "✓ ${SCRIPT}: deleted (HTTP $status)"
+
+      - name: Summary
+        run: |
+          cat <<EOF >> "$GITHUB_STEP_SUMMARY"
+          ## 🗑️ Deploy deleted
+
+          Cloudflare Worker \`$SCRIPT\` was permanently deleted.
+
+          The GitHub repository is untouched. Re-deploy by running **deploy-prod**
+          (or push to main) to recreate the Worker.
+          EOF
+
+  reject:
+    if: github.event.inputs.confirm != 'yes'
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "Refusing to run: confirm input was '${{ github.event.inputs.confirm }}', expected 'yes'."
+          exit 1

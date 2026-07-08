@@ -1,0 +1,39 @@
+{
+  "name": "template-cloudflare",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "setup": "node packages/project-setup-cli/src/index.mjs",
+    "dev": "turbo dev",
+    "update": "pnpm update --recursive --latest",
+    "build": "turbo build",
+    "check-types": "turbo check-types",
+    "dev:native": "turbo -F native dev",
+    "dev:web": "turbo -F web dev",
+    "db:push": "turbo -F @template-cloudflare/db db:push",
+    "db:studio": "turbo -F @template-cloudflare/db db:studio",
+    "db:generate": "turbo -F @template-cloudflare/db db:generate",
+    "db:migrate": "turbo -F @template-cloudflare/db db:migrate",
+    "deploy": "turbo -F web deploy",
+    "check": "oxlint && oxfmt --write"
+  },
+  "dependencies": {
+    "@template-cloudflare/env": "workspace:*",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "4.20260621.1",
+    "@template-cloudflare/config": "workspace:*",
+    "@types/node": "catalog:",
+    "oxfmt": "0.55.0",
+    "oxlint": "1.70.0",
+    "turbo": "2.9.18",
+    "typescript": "catalog:"
+  },
+  "packageManager": "pnpm@11.5.2+sha512.71c631e382066efc25625d5cf029075de07b61b37f6e27350fbd84b1bda5864c8c1967adc280776b45c30a715c0359a3be08fef42d5bb09e2b99029979692916"
+}

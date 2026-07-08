@@ -1,0 +1,14 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "template-agency-web",
+  "compatibility_date": "2026-06-06",
+  "compatibility_flags": ["nodejs_compat"],
+  // Static landing template: TanStack Start prerenders every route to HTML at
+  // build time and the deployed Worker serves them. There is no database / oRPC /
+  // auth, so a request can never SSR-500 on a dead DB. `vite build` emits the
+  // Worker + client assets under dist/; `wrangler deploy` ships them.
+  "main": "@tanstack/react-start/server-entry",
+  "observability": {
+    "enabled": true
+  }
+}

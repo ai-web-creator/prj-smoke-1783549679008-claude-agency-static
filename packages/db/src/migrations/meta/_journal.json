@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1780740358026,
+      "tag": "0000_careless_mentallo",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1780747658964,
+      "tag": "0001_add_rate_limit",
+      "breakpoints": true
+    }
+  ]
+}

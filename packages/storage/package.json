@@ -1,0 +1,28 @@
+{
+  "name": "@template-cloudflare/storage",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./config": "./src/config.ts",
+    "./keys": "./src/keys.ts"
+  },
+  "scripts": {
+    "check-types": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "3.1073.0",
+    "@aws-sdk/lib-storage": "3.1073.0",
+    "@aws-sdk/s3-presigned-post": "3.1073.0",
+    "@aws-sdk/s3-request-presigner": "3.1073.0",
+    "@template-cloudflare/env": "workspace:*",
+    "files-sdk": "2.0.0"
+  },
+  "devDependencies": {
+    "@template-cloudflare/config": "workspace:*",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  }
+}

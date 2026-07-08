@@ -1,0 +1,122 @@
+name: Emergency shutdown (wrangler worker)
+
+# Manual kill-switch for the production Worker. Disables/enables the script's
+# workers.dev subdomain via the Cloudflare API. The Worker script stays
+# deployed — only its public routing is toggled, so this is fully reversible in
+# seconds.
+#
+# When action=shutdown:
+#   - Cloudflare stops routing requests to the script (default 1101 at the edge).
+#   - Zero Workers Requests are billed.
+# When action=restore:
+#   - Routing is re-enabled; app is live again on next propagation (~seconds).
+#
+# Target: production Worker "template-agency-web".
+# Does NOT touch PR preview Workers (torn down by pr-preview.yml on close).
+#
+# NOTE: if you serve prod from a custom domain/route (not workers.dev), this
+# toggle won't fully block traffic — disable the route or use a WAF rule instead.
+#
+# Required secrets:
+#   CF_API_TOKEN   - needs "Workers Scripts:Edit" on the account
+#   ACCOUNT_ID
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "shutdown = disable routing; restore = re-enable"
+        required: true
+        type: choice
+        options: [shutdown, restore]
+      confirm:
+        description: 'Type "yes" to confirm (guards against accidental triggers)'
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: emergency-shutdown
+  cancel-in-progress: false
+
+jobs:
+  toggle:
+    if: github.event.inputs.confirm == 'yes'
+    runs-on: ubuntu-latest
+    env:
+      ACTION: ${{ github.event.inputs.action }}
+      SCRIPT: template-agency-web
+      ACCOUNT_ID: ${{ secrets.ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+    steps:
+      - name: Resolve enabled flag
+        id: flag
+        run: |
+          case "$ACTION" in
+            shutdown) echo "enabled=false" >> "$GITHUB_OUTPUT" ;;
+            restore)  echo "enabled=true"  >> "$GITHUB_OUTPUT" ;;
+            *) echo "Unknown action: $ACTION"; exit 1 ;;
+          esac
+
+      - name: Toggle workers.dev subdomain
+        run: |
+          set -euo pipefail
+          ENABLED="${{ steps.flag.outputs.enabled }}"
+          echo "→ Setting ${SCRIPT}.workers.dev enabled=${ENABLED}"
+          status=$(curl -s -o /tmp/resp.json -w "%{http_code}" \
+            -X POST \
+            "https://api.cloudflare.com/client/v4/accounts/${ACCOUNT_ID}/workers/scripts/${SCRIPT}/subdomain" \
+            -H "Authorization: Bearer ${CF_API_TOKEN}" \
+            -H "Content-Type: application/json" \
+            -d "{\"enabled\": ${ENABLED}, \"previews_enabled\": ${ENABLED}}")
+          cat /tmp/resp.json; echo ""
+          if [[ "$status" != "200" ]]; then
+            echo "Failed for ${SCRIPT}: HTTP $status"
+            exit 1
+          fi
+
+      - name: Verify state
+        run: |
+          set -euo pipefail
+          EXPECTED="${{ steps.flag.outputs.enabled }}"
+          actual=$(curl -s \
+            "https://api.cloudflare.com/client/v4/accounts/${ACCOUNT_ID}/workers/scripts/${SCRIPT}/subdomain" \
+            -H "Authorization: Bearer ${CF_API_TOKEN}" \
+            | jq -r '.result.enabled')
+          if [[ "$actual" != "$EXPECTED" ]]; then
+            echo "Verification failed for ${SCRIPT}: expected=${EXPECTED} actual=${actual}"
+            exit 1
+          fi
+          echo "✓ ${SCRIPT}: enabled=${actual}"
+
+      - name: Summary
+        run: |
+          if [[ "$ACTION" == "shutdown" ]]; then
+            cat <<EOF >> "$GITHUB_STEP_SUMMARY"
+          ## 🛑 Emergency shutdown applied
+
+          Script disabled: \`$SCRIPT\`
+
+          The Worker is still deployed but Cloudflare is no longer routing requests to it — **zero Workers Requests are billed**.
+
+          To bring service back: re-run this workflow with **action=restore**.
+          EOF
+          else
+            cat <<EOF >> "$GITHUB_STEP_SUMMARY"
+          ## ✅ Service restored
+
+          Script re-enabled: \`$SCRIPT\`
+
+          Routing is propagating now (a few seconds).
+          EOF
+          fi
+
+  reject:
+    if: github.event.inputs.confirm != 'yes'
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "Refusing to run: confirm input was '${{ github.event.inputs.confirm }}', expected 'yes'."
+          exit 1

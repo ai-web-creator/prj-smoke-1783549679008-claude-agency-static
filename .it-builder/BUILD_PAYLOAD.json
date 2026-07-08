@@ -1,0 +1,17 @@
+{
+  "jobId": "92b55b9f-a232-4872-a8fe-b8c3ebac1a1a",
+  "projectRef": "PRJ-SMOKE-1783549679008",
+  "engine": "claude",
+  "templateKey": "agency-static",
+  "runId": "claude-prj-smoke-1783549679008-1",
+  "template": {
+    "sourceRepo": "ai-web-creator/template-agency-static",
+    "sourceBranch": "main",
+    "runtime": "static",
+    "hasDatabase": false
+  },
+  "mcp": {
+    "configPath": "/workspace/.it-builder/mcp.json",
+    "strict": true
+  }
+}

@@ -1,0 +1,3 @@
+{
+  "extends": "@template-cloudflare/config/tsconfig.base.json"
+}

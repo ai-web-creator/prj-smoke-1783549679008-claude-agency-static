@@ -1,0 +1,36 @@
+{
+  "name": "@template-cloudflare/api",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {
+    "check-types": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@orpc/client": "catalog:",
+    "@orpc/openapi": "catalog:",
+    "@orpc/server": "catalog:",
+    "@orpc/zod": "catalog:",
+    "@template-cloudflare/auth": "workspace:*",
+    "@template-cloudflare/db": "workspace:*",
+    "@template-cloudflare/env": "workspace:*",
+    "@template-cloudflare/errors": "workspace:*",
+    "@template-cloudflare/storage": "workspace:*",
+    "@types/pg": "8.20.0",
+    "dotenv": "catalog:",
+    "drizzle-orm": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@template-cloudflare/config": "workspace:*",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  }
+}

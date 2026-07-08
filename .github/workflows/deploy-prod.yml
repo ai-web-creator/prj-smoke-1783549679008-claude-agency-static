@@ -1,0 +1,59 @@
+name: Deploy prod (wrangler)
+
+# Deploys production on every push to `main`. The TanStack Start app is built
+# and deployed as a single Cloudflare Worker ("template-agency-web").
+#
+# Runs in its own concurrency group, so a PR event can never cancel a prod deploy.
+# Production approval gates (if you want them) go under
+# Settings -> Environments -> production.
+#
+# The app derives its own base URL / trusted origins from each request, so no URL
+# configuration is needed. To serve from a custom domain, add a `routes` entry to
+# apps/web/wrangler.jsonc.
+#
+# Required GitHub Actions configuration:
+#   Secrets: CF_API_TOKEN, ACCOUNT_ID
+#   This is a STATIC prerendered landing page — no database, auth, or storage at
+#   runtime, so no further Worker secrets are needed.
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-prod
+  cancel-in-progress: false
+
+jobs:
+  prod:
+    runs-on: ubuntu-latest
+    environment:
+      name: production
+      url: ${{ steps.deploy.outputs.deployment-url }}
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6
+      - uses: pnpm/action-setup@0e279bb959325dab635dd2c09392533439d90093 # v6
+      - uses: actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+
+      - name: Build web (TanStack Start -> Worker)
+        run: pnpm --filter web build
+
+      - name: Deploy to production
+        id: deploy
+        uses: cloudflare/wrangler-action@ebbaa1584979971c8614a24965b4405ff95890e0 # v4
+        with:
+          apiToken: ${{ secrets.CF_API_TOKEN }}
+          accountId: ${{ secrets.ACCOUNT_ID }}
+          wranglerVersion: "4.98.0"
+          packageManager: pnpm
+          workingDirectory: apps/web
+          command: deploy
+        # Static prerendered landing page — no DB / auth / storage at runtime, so
+        # no Worker secrets are uploaded (mirrors the astro-landing template).

@@ -1,0 +1,3413 @@
+{
+  "version": "1.0.0",
+  "gitCommitHash": "b645a21bd7c3f4404d17bee7731d9b0abaaf6605",
+  "generatedAt": "2026-06-06T10:20:48.344Z",
+  "files": {
+    ".github/workflows/deploy-prod.yml": {
+      "filePath": ".github/workflows/deploy-prod.yml",
+      "contentHash": "3237825f639553ed0eebd84eb032f9819ee8782726dde66adb46cd00b36fcd14",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 63,
+      "hasStructuralAnalysis": true
+    },
+    ".github/workflows/emergency-shutdown.yml": {
+      "filePath": ".github/workflows/emergency-shutdown.yml",
+      "contentHash": "1d688860a0407cc03506e1274f5d36041fa436a792045bc0f5424fa73db27021",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 123,
+      "hasStructuralAnalysis": true
+    },
+    ".github/workflows/pr-preview.yml": {
+      "filePath": ".github/workflows/pr-preview.yml",
+      "contentHash": "33dfc30168e3b6d2b0429e07f96b775401a05cbe172b4dc6ddb2fb0333f22062",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 135,
+      "hasStructuralAnalysis": true
+    },
+    ".mcp.json": {
+      "filePath": ".mcp.json",
+      "contentHash": "7e1827443d7273365f8ea95b88ce2cbc033bb0bed34cf96a988651e241f1b291",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 33,
+      "hasStructuralAnalysis": true
+    },
+    ".npmrc": {
+      "filePath": ".npmrc",
+      "contentHash": "eab413a4401d048969cb705c0a71d8d3e3588c2863bc23d14d8b9a08e97eb114",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 2,
+      "hasStructuralAnalysis": false
+    },
+    ".oxfmtrc.json": {
+      "filePath": ".oxfmtrc.json",
+      "contentHash": "2252f7d27614f9f5e999aee66f78b890eef5a8a1bd9f21f562d8ea46cb373df4",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 4,
+      "hasStructuralAnalysis": true
+    },
+    ".oxlintrc.json": {
+      "filePath": ".oxlintrc.json",
+      "contentHash": "72f1069523078c99916da4a57bce5f301d4a78ce58b829c3a58d5a12b4958cd7",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 12,
+      "hasStructuralAnalysis": true
+    },
+    ".understand-anything/.understandignore": {
+      "filePath": ".understand-anything/.understandignore",
+      "contentHash": "c01aac3fcfd90b1647c4a74f3954bc1bc45d06977cde6f7950d53793ae283634",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 56,
+      "hasStructuralAnalysis": false
+    },
+    ".understand-anything/fingerprints.json": {
+      "filePath": ".understand-anything/fingerprints.json",
+      "contentHash": "dcb6cedf7d7e9b83120c39900078355b077f8c0be8a71523d23596020267c4a8",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 3314,
+      "hasStructuralAnalysis": true
+    },
+    ".understand-anything/knowledge-graph.json": {
+      "filePath": ".understand-anything/knowledge-graph.json",
+      "contentHash": "0ff738d2e092177d1ce5a0c122a8660ec3a90acea9124976a0e8de9c49dc172a",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 4241,
+      "hasStructuralAnalysis": true
+    },
+    ".understand-anything/meta.json": {
+      "filePath": ".understand-anything/meta.json",
+      "contentHash": "f828695dfef9ecbb681d1e025a3eea73ddfd95b97bd1405fe3ce84b70be3f1d0",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 6,
+      "hasStructuralAnalysis": true
+    },
+    "apps/native/.env.example": {
+      "filePath": "apps/native/.env.example",
+      "contentHash": "835cb3f268194f0660303bcadcfff3840f6734442c895b2370192ac6e3bc0aa3",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 8,
+      "hasStructuralAnalysis": true
+    },
+    "apps/native/app.json": {
+      "filePath": "apps/native/app.json",
+      "contentHash": "deec8aaa0e3e35a67f7acad7fce221c8961409dcc0cb0279702912383f1ecc65",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 18,
+      "hasStructuralAnalysis": true
+    },
+    "apps/native/app/_layout.tsx": {
+      "filePath": "apps/native/app/_layout.tsx",
+      "contentHash": "f21ab6427c75d6eb9a3eb3297a301dc1f8ec1cbe685b56387bc97a583938ac4f",
+      "functions": [
+        {
+          "name": "StackLayout",
+          "params": [],
+          "exported": false,
+          "lineCount": 8
+        },
+        {
+          "name": "Layout",
+          "params": [],
+          "exported": true,
+          "lineCount": 15
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@/global.css",
+          "specifiers": []
+        },
+        {
+          "source": "@tanstack/react-query",
+          "specifiers": [
+            "QueryClientProvider"
+          ]
+        },
+        {
+          "source": "expo-router",
+          "specifiers": [
+            "Stack"
+          ]
+        },
+        {
+          "source": "heroui-native",
+          "specifiers": [
+            "HeroUINativeProvider"
+          ]
+        },
+        {
+          "source": "react-native-gesture-handler",
+          "specifiers": [
+            "GestureHandlerRootView"
+          ]
+        },
+        {
+          "source": "react-native-keyboard-controller",
+          "specifiers": [
+            "KeyboardProvider"
+          ]
+        },
+        {
+          "source": "@/contexts/app-theme-context",
+          "specifiers": [
+            "AppThemeProvider"
+          ]
+        },
+        {
+          "source": "@/utils/orpc",
+          "specifiers": [
+            "queryClient"
+          ]
+        }
+      ],
+      "exports": [
+        "unstable_settings",
+        "Layout"
+      ],
+      "totalLines": 39,
+      "hasStructuralAnalysis": true
+    },
+    "apps/native/app/(drawer)/_layout.tsx": {
+      "filePath": "apps/native/app/(drawer)/_layout.tsx",
+      "contentHash": "0c8d23e862223afc429732cb8f2a90799923269f472aa647b842fae8a0c37afc",
+      "functions": [
+        {
+          "name": "DrawerLayout",
+          "params": [],
+          "exported": false,
+          "lineCount": 77
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@expo/vector-icons",
+          "specifiers": [
+            "Ionicons",
+            "MaterialIcons"
+          ]
+        },
+        {
+          "source": "expo-router",
+          "specifiers": [
+            "Link"
+          ]
+        },
+        {
+          "source": "expo-router/drawer",
+          "specifiers": [
+            "Drawer"
+          ]
+        },
+        {
+          "source": "heroui-native",
+          "specifiers": [
+            "useThemeColor"
+          ]
+        },
+        {
+          "source": "react",
+          "specifiers": [
+            "React",
+            "useCallback"
+          ]
+        },
+        {
+          "source": "react-native",
+          "specifiers": [
+            "Pressable",
+            "Text"
+          ]
+        },
+        {
+          "source": "@/components/theme-toggle",
+          "specifiers": [
+            "ThemeToggle"
+          ]
+        }
+      ],
+      "exports": [],
+      "totalLines": 89,
+      "hasStructuralAnalysis": true
+    },
+    "apps/native/app/(drawer)/(tabs)/_layout.tsx": {
+      "filePath": "apps/native/app/(drawer)/(tabs)/_layout.tsx",
+      "contentHash": "dba5933199f5da61d521462d75f711b73b893ddd79c148570dbeac9bb4e3cce1",
+      "functions": [
+        {
+          "name": "TabLayout",
+          "params": [],
+          "exported": true,
+          "lineCount": 38
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@expo/vector-icons",
+          "specifiers": [
+            "Ionicons"
+          ]
+        },
+        {
+          "source": "expo-router",
+          "specifiers": [
+            "Tabs"
+          ]
+        },
+        {
+          "source": "heroui-native",
+          "specifiers": [
+            "useThemeColor"
+          ]
+        }
+      ],
+      "exports": [
+        "TabLayout"
+      ],
+      "totalLines": 43,
+      "hasStructuralAnalysis": true
+    },
+    "apps/native/app/(drawer)/(tabs)/index.tsx": {
+      "filePath": "apps/native/app/(drawer)/(tabs)/index.tsx",
+      "contentHash": "a218bb49471f94f8aafecd86286fe95ebc48057bee22456b4819d898f145a492",
+      "functions": [
+        {
+          "name": "Home",
+          "params": [],
+          "exported": true,
+          "lineCount": 11
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "heroui-native",
+          "specifiers": [
+            "Card"
+          ]
+        },
+        {
+          "source": "react-native",
+          "specifiers": [
+            "Text",
+            "View"
+          ]
+        },
+        {
+          "source": "@/components/container",
+          "specifiers": [
+            "Container"
+          ]
+        }
+      ],
+      "exports": [
+        "Home"
+      ],
+      "totalLines": 17,
+      "hasStructuralAnalysis": true
+    },
+    "apps/native/app/(drawer)/(tabs)/two.tsx": {
+      "filePath": "apps/native/app/(drawer)/(tabs)/two.tsx",
+      "contentHash": "f0cf1e22ba547cf1fe0ad66a3de024088fa31e1b42f70ab9215240c7cfca28eb",
+      "functions": [
+        {
+          "name": "TabTwo",
+          "params": [],
+          "exported": true,
+          "lineCount": 11
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "heroui-native",
+          "specifiers": [
+            "Card"
+          ]
+        },
+        {
+          "source": "react-native",
+          "specifiers": [
+            "Text",
+            "View"
+          ]
+        },
+        {
+          "source": "@/components/container",
+          "specifiers": [
+            "Container"
+          ]
+        }
+      ],
+      "exports": [
+        "TabTwo"
+      ],
+      "totalLines": 17,
+      "hasStructuralAnalysis": true
+    },
+    "apps/native/app/(drawer)/index.tsx": {
+      "filePath": "apps/native/app/(drawer)/index.tsx",
+      "contentHash": "3ff8cd1f9bc798be9962b55716e42dfebe54a587d51455b6ff3b7713cc83eb6d",
+      "functions": [
+        {
+          "name": "Home",
+          "params": [],
+          "exported": true,
+          "lineCount": 84
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@expo/vector-icons",
+          "specifiers": [
+            "Ionicons"
+          ]
+        },
+        {
+          "source": "@tanstack/react-query",
+          "specifiers": [
+            "useQuery"
+          ]
+        },
+        {
+          "source": "heroui-native",
+          "specifiers": [
+            "Card",
+            "Chip",
+            "useThemeColor"
+          ]
+        },
+        {
+          "source": "react-native",
+          "specifiers": [
+            "Text",
+            "View",
+            "Pressable"
+          ]
+        },
+        {
+          "source": "@/components/container",
+          "specifiers": [
+            "Container"
+          ]
+        },
+        {
+          "source": "@/components/sign-in",
+          "specifiers": [
+            "SignIn"
+          ]
+        },
+        {
+          "source": "@/components/sign-up",
+          "specifiers": [
+            "SignUp"
+          ]
+        },
+        {
+          "source": "@/lib/auth-client",
+          "specifiers": [
+            "authClient"
+          ]
+        },
+        {
+          "source": "@/utils/orpc",
+          "specifiers": [
+            "queryClient",
+            "orpc"
+          ]
+        }
+      ],
+      "exports": [
+        "Home"
+      ],
+      "totalLines": 96,
+      "hasStructuralAnalysis": true
+    },
+    "apps/native/app/(drawer)/todos.tsx": {
+      "filePath": "apps/native/app/(drawer)/todos.tsx",
+      "contentHash": "0ca0bf96f04ea1d82ae1046475ca5fe4c9c78d19a6c010d2aae7d9cf7b120342",
+      "functions": [
+        {
+          "name": "TodosScreen",
+          "params": [],
+          "exported": true,
+          "lineCount": 155
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@expo/vector-icons",
+          "specifiers": [
+            "Ionicons"
+          ]
+        },
+        {
+          "source": "@tanstack/react-query",
+          "specifiers": [
+            "useMutation",
+            "useQuery"
+          ]
+        },
+        {
+          "source": "heroui-native",
+          "specifiers": [
+            "Button",
+            "Checkbox",
+            "Chip",
+            "Spinner",
+            "Surface",
+            "Input",
+            "TextField",
+            "useThemeColor"
+          ]
+        },
+        {
+          "source": "react",
+          "specifiers": [
+            "useState"
+          ]
+        },
+        {
+          "source": "react-native",
+          "specifiers": [
+            "View",
+            "Text",
+            "ScrollView",
+            "Alert"
+          ]
+        },
+        {
+          "source": "@/components/container",
+          "specifiers": [
+            "Container"
+          ]
+        },
+        {
+          "source": "@/utils/orpc",
+          "specifiers": [
+            "orpc"
+          ]
+        }
+      ],
+      "exports": [
+        "TodosScreen"
+      ],
+      "totalLines": 174,
+      "hasStructuralAnalysis": true
+    },
+    "apps/native/app/+not-found.tsx": {
+      "filePath": "apps/native/app/+not-found.tsx",
+      "contentHash": "46583cb7b2ad113343fe784f0abb1d8f94bd90c89d7b12a6fbba778fe988c162",
+      "functions": [
+        {
+          "name": "NotFoundScreen",
+          "params": [],
+          "exported": true,
+          "lineCount": 21
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "expo-router",
+          "specifiers": [
+            "Link",
+            "Stack"
+          ]
+        },
+        {
+          "source": "heroui-native",
+          "specifiers": [
+            "Button",
+            "Surface"
+          ]
+        },
+        {
+          "source": "react-native",
+          "specifiers": [
+            "Text",
+            "View"
+          ]
+        },
+        {
+          "source": "@/components/container",
+          "specifiers": [
+            "Container"
+          ]
+        }
+      ],
+      "exports": [
+        "NotFoundScreen"
+      ],
+      "totalLines": 28,
+      "hasStructuralAnalysis": true
+    },
+    "apps/native/app/modal.tsx": {
+      "filePath": "apps/native/app/modal.tsx",
+      "contentHash": "6823d2b1093b36369942b19c716d06f5eb50565e395d91ed147bff505f761e76",
+      "functions": [
+        {
+          "name": "Modal",
+          "params": [],
+          "exported": false,
+          "lineCount": 28
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@expo/vector-icons",
+          "specifiers": [
+            "Ionicons"
+          ]
+        },
+        {
+          "source": "expo-router",
+          "specifiers": [
+            "router"
+          ]
+        },
+        {
+          "source": "heroui-native",
+          "specifiers": [
+            "Button",
+            "Surface",
+            "useThemeColor"
+          ]
+        },
+        {
+          "source": "react-native",
+          "specifiers": [
+            "Text",
+            "View"
+          ]
+        },
+        {
+          "source": "@/components/container",
+          "specifiers": [
+            "Container"
+          ]
+        }
+      ],
+      "exports": [],
+      "totalLines": 38,
+      "hasStructuralAnalysis": true
+    },
+    "apps/native/components/container.tsx": {
+      "filePath": "apps/native/components/container.tsx",
+      "contentHash": "97d7f9cff1d75af2fade4aca33a171f93db941dda223ac3dd9cd072a4a0d1c1c",
+      "functions": [
+        {
+          "name": "Container",
+          "params": [
+            "{\n  children,\n  className,\n  isScrollable = true,\n  scrollViewProps,\n  ...props\n}"
+          ],
+          "exported": true,
+          "lineCount": 32
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "heroui-native",
+          "specifiers": [
+            "cn"
+          ]
+        },
+        {
+          "source": "react",
+          "specifiers": [
+            "PropsWithChildren"
+          ]
+        },
+        {
+          "source": "react-native",
+          "specifiers": [
+            "ScrollView",
+            "View",
+            "ScrollViewProps",
+            "ViewProps"
+          ]
+        },
+        {
+          "source": "react-native-reanimated",
+          "specifiers": [
+            "Animated",
+            "AnimatedProps"
+          ]
+        },
+        {
+          "source": "react-native-safe-area-context",
+          "specifiers": [
+            "useSafeAreaInsets"
+          ]
+        }
+      ],
+      "exports": [
+        "Container"
+      ],
+      "totalLines": 47,
+      "hasStructuralAnalysis": true
+    },
+    "apps/native/components/sign-in.tsx": {
+      "filePath": "apps/native/components/sign-in.tsx",
+      "contentHash": "18d90c44dba3c239224cf02bc11f7e341ac14e0330be40b9a57c47c9c05087d0",
+      "functions": [
+        {
+          "name": "getErrorMessage",
+          "params": [
+            "error"
+          ],
+          "returnType": "string | null",
+          "exported": false,
+          "lineCount": 26
+        },
+        {
+          "name": "SignIn",
+          "params": [],
+          "exported": true,
+          "lineCount": 116
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@tanstack/react-form",
+          "specifiers": [
+            "useForm"
+          ]
+        },
+        {
+          "source": "heroui-native",
+          "specifiers": [
+            "Button",
+            "FieldError",
+            "Input",
+            "Label",
+            "Spinner",
+            "Surface",
+            "TextField",
+            "useToast"
+          ]
+        },
+        {
+          "source": "react",
+          "specifiers": [
+            "useRef"
+          ]
+        },
+        {
+          "source": "react-native",
+          "specifiers": [
+            "Text",
+            "TextInput",
+            "View"
+          ]
+        },
+        {
+          "source": "zod",
+          "specifiers": [
+            "z"
+          ]
+        },
+        {
+          "source": "@/lib/auth-client",
+          "specifiers": [
+            "authClient"
+          ]
+        },
+        {
+          "source": "@/utils/orpc",
+          "specifiers": [
+            "queryClient"
+          ]
+        }
+      ],
+      "exports": [
+        "SignIn"
+      ],
+      "totalLines": 169,
+      "hasStructuralAnalysis": true
+    },
+    "apps/native/components/sign-up.tsx": {
+      "filePath": "apps/native/components/sign-up.tsx",
+      "contentHash": "c24b1d31f743f981bb71bcde9d7667388233ee1f1e886cb347c6ccc5fda2b0a0",
+      "functions": [
+        {
+          "name": "getErrorMessage",
+          "params": [
+            "error"
+          ],
+          "returnType": "string | null",
+          "exported": false,
+          "lineCount": 26
+        },
+        {
+          "name": "SignUp",
+          "params": [],
+          "exported": true,
+          "lineCount": 141
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@tanstack/react-form",
+          "specifiers": [
+            "useForm"
+          ]
+        },
+        {
+          "source": "heroui-native",
+          "specifiers": [
+            "Button",
+            "FieldError",
+            "Input",
+            "Label",
+            "Spinner",
+            "Surface",
+            "TextField",
+            "useToast"
+          ]
+        },
+        {
+          "source": "react",
+          "specifiers": [
+            "useRef"
+          ]
+        },
+        {
+          "source": "react-native",
+          "specifiers": [
+            "Text",
+            "TextInput",
+            "View"
+          ]
+        },
+        {
+          "source": "zod",
+          "specifiers": [
+            "z"
+          ]
+        },
+        {
+          "source": "@/lib/auth-client",
+          "specifiers": [
+            "authClient"
+          ]
+        },
+        {
+          "source": "@/utils/orpc",
+          "specifiers": [
+            "queryClient"
+          ]
+        }
+      ],
+      "exports": [
+        "SignUp"
+      ],
+      "totalLines": 193,
+      "hasStructuralAnalysis": true
+    },
+    "apps/native/components/theme-toggle.tsx": {
+      "filePath": "apps/native/components/theme-toggle.tsx",
+      "contentHash": "07396bbe21fd456ff4ac9677153d1e3ecb6966b1e422bc9e4adcfdf83f261c2b",
+      "functions": [
+        {
+          "name": "ThemeToggle",
+          "params": [],
+          "exported": true,
+          "lineCount": 25
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@expo/vector-icons",
+          "specifiers": [
+            "Ionicons"
+          ]
+        },
+        {
+          "source": "expo-haptics",
+          "specifiers": [
+            "* as Haptics"
+          ]
+        },
+        {
+          "source": "react-native",
+          "specifiers": [
+            "Platform",
+            "Pressable"
+          ]
+        },
+        {
+          "source": "react-native-reanimated",
+          "specifiers": [
+            "Animated",
+            "FadeOut",
+            "ZoomIn"
+          ]
+        },
+        {
+          "source": "uniwind",
+          "specifiers": [
+            "withUniwind"
+          ]
+        },
+        {
+          "source": "@/contexts/app-theme-context",
+          "specifiers": [
+            "useAppTheme"
+          ]
+        }
+      ],
+      "exports": [
+        "ThemeToggle"
+      ],
+      "totalLines": 36,
+      "hasStructuralAnalysis": true
+    },
+    "apps/native/contexts/app-theme-context.tsx": {
+      "filePath": "apps/native/contexts/app-theme-context.tsx",
+      "contentHash": "83ee1012bb7915fa4f9a5448855410b4da3b9cbe04eb155c70a99f40523e3ab9",
+      "functions": [
+        {
+          "name": "AppThemeProvider",
+          "params": [
+            "{ children }"
+          ],
+          "exported": true,
+          "lineCount": 32
+        },
+        {
+          "name": "useAppTheme",
+          "params": [],
+          "exported": true,
+          "lineCount": 7
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "react",
+          "specifiers": [
+            "React",
+            "createContext",
+            "useCallback",
+            "useContext",
+            "useMemo"
+          ]
+        },
+        {
+          "source": "uniwind",
+          "specifiers": [
+            "Uniwind",
+            "useUniwind"
+          ]
+        }
+      ],
+      "exports": [
+        "AppThemeProvider",
+        "useAppTheme"
+      ],
+      "totalLines": 56,
+      "hasStructuralAnalysis": true
+    },
+    "apps/native/global.css": {
+      "filePath": "apps/native/global.css",
+      "contentHash": "f2ea3a72fac272ef6c9eee429e72778a50c23d363ed01b924d2267973ba014a4",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 6,
+      "hasStructuralAnalysis": false
+    },
+    "apps/native/lib/auth-client.ts": {
+      "filePath": "apps/native/lib/auth-client.ts",
+      "contentHash": "7fffd68be789db4ba6650d67dd11b6937709d7708a70b0bdd62566fdb7a40a59",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@better-auth/expo/client",
+          "specifiers": [
+            "expoClient"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/env/native",
+          "specifiers": [
+            "env"
+          ]
+        },
+        {
+          "source": "better-auth/react",
+          "specifiers": [
+            "createAuthClient"
+          ]
+        },
+        {
+          "source": "expo-constants",
+          "specifiers": [
+            "Constants"
+          ]
+        },
+        {
+          "source": "expo-secure-store",
+          "specifiers": [
+            "* as SecureStore"
+          ]
+        }
+      ],
+      "exports": [
+        "authClient"
+      ],
+      "totalLines": 17,
+      "hasStructuralAnalysis": true
+    },
+    "apps/native/metro.config.js": {
+      "filePath": "apps/native/metro.config.js",
+      "contentHash": "424c51a3be85f3cb218f89cb84d2216cfea68823400342fbb52605fa403cd18c",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 14,
+      "hasStructuralAnalysis": true
+    },
+    "apps/native/package.json": {
+      "filePath": "apps/native/package.json",
+      "contentHash": "c3e1cfd58e75f383f0e304a63dbacfba4d02d2a67ffbbdaaf81d58fc197903cf",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 62,
+      "hasStructuralAnalysis": true
+    },
+    "apps/native/tsconfig.json": {
+      "filePath": "apps/native/tsconfig.json",
+      "contentHash": "33fbec05014adb7efa753ebc06c71b741c1cb91639d3fecb1f1c0ce081584282",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 11,
+      "hasStructuralAnalysis": true
+    },
+    "apps/native/uniwind-env.d.ts": {
+      "filePath": "apps/native/uniwind-env.d.ts",
+      "contentHash": "1e6b7cc8c1bf41fe6773bc0711276c2328f4d8339bc637779409470460ceadc6",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 4,
+      "hasStructuralAnalysis": true
+    },
+    "apps/native/utils/orpc.ts": {
+      "filePath": "apps/native/utils/orpc.ts",
+      "contentHash": "b49ec1275e6da8409270c86381e92892c584633d4d69243073912f21d135b0e3",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@orpc/client",
+          "specifiers": [
+            "createORPCClient"
+          ]
+        },
+        {
+          "source": "@orpc/client/fetch",
+          "specifiers": [
+            "RPCLink"
+          ]
+        },
+        {
+          "source": "@orpc/tanstack-query",
+          "specifiers": [
+            "createTanstackQueryUtils"
+          ]
+        },
+        {
+          "source": "@tanstack/react-query",
+          "specifiers": [
+            "QueryCache",
+            "QueryClient"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/api/routers/index",
+          "specifiers": [
+            "AppRouterClient"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/env/native",
+          "specifiers": [
+            "env"
+          ]
+        },
+        {
+          "source": "react-native",
+          "specifiers": [
+            "Platform"
+          ]
+        },
+        {
+          "source": "@/lib/auth-client",
+          "specifiers": [
+            "authClient"
+          ]
+        }
+      ],
+      "exports": [
+        "queryClient",
+        "link",
+        "client",
+        "orpc"
+      ],
+      "totalLines": 44,
+      "hasStructuralAnalysis": true
+    },
+    "apps/web/.dev.vars.example": {
+      "filePath": "apps/web/.dev.vars.example",
+      "contentHash": "177fb3f3315b43b9b5e9a348243fa9943d11988f76e379e7e0a1ae77fdcb7d6d",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 13,
+      "hasStructuralAnalysis": false
+    },
+    "apps/web/.env.example": {
+      "filePath": "apps/web/.env.example",
+      "contentHash": "0940fb608ece5169ce49876ceee8783ca44659747c82eebfc286c20cddafe96a",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 6,
+      "hasStructuralAnalysis": true
+    },
+    "apps/web/components.json": {
+      "filePath": "apps/web/components.json",
+      "contentHash": "088ff2a1fb6ce63cc202a17a5b0ed1cb8596411ab99781861e5ccff2460da562",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 25,
+      "hasStructuralAnalysis": true
+    },
+    "apps/web/nitro.config.ts": {
+      "filePath": "apps/web/nitro.config.ts",
+      "contentHash": "e0dfe5211c5c599901e79df32d616503e65ded697226881cf20211ded425fa84",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "evlog/nitro/v3",
+          "specifiers": [
+            "evlog"
+          ]
+        },
+        {
+          "source": "nitro",
+          "specifiers": [
+            "defineConfig"
+          ]
+        }
+      ],
+      "exports": [],
+      "totalLines": 14,
+      "hasStructuralAnalysis": true
+    },
+    "apps/web/package.json": {
+      "filePath": "apps/web/package.json",
+      "contentHash": "48d7853ed5adc43abd71dd551fbefc9cbe9276f8f08199b667e700a853d98bd7",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 58,
+      "hasStructuralAnalysis": true
+    },
+    "apps/web/public/robots.txt": {
+      "filePath": "apps/web/public/robots.txt",
+      "contentHash": "90d24bc3bf698ac1e173739502298ccca72adf1f564fab05f484b8c48d1cadd2",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 4,
+      "hasStructuralAnalysis": false
+    },
+    "apps/web/server/plugins/evlog-auth.ts": {
+      "filePath": "apps/web/server/plugins/evlog-auth.ts",
+      "contentHash": "7ada7f5e741ff04114e26df69fe32e48422c74dd4147386aa334c487dc190ddf",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@template-cloudflare/auth",
+          "specifiers": [
+            "createAuth"
+          ]
+        },
+        {
+          "source": "evlog/better-auth",
+          "specifiers": [
+            "createAuthIdentifier",
+            "BetterAuthInstance"
+          ]
+        }
+      ],
+      "exports": [],
+      "totalLines": 13,
+      "hasStructuralAnalysis": true
+    },
+    "apps/web/src/components/header.tsx": {
+      "filePath": "apps/web/src/components/header.tsx",
+      "contentHash": "e7b3b60ee9d348e87372f4fe2522eaaf00c443882fe5f06f5646b8bd8369217f",
+      "functions": [
+        {
+          "name": "Header",
+          "params": [],
+          "exported": true,
+          "lineCount": 27
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@tanstack/react-router",
+          "specifiers": [
+            "Link"
+          ]
+        },
+        {
+          "source": "./user-menu",
+          "specifiers": [
+            "UserMenu"
+          ]
+        }
+      ],
+      "exports": [
+        "Header"
+      ],
+      "totalLines": 32,
+      "hasStructuralAnalysis": true
+    },
+    "apps/web/src/components/loader.tsx": {
+      "filePath": "apps/web/src/components/loader.tsx",
+      "contentHash": "e4301531df37972ae910e15317725de58d43bec2a95fe40ad67c6e8b7013d5bb",
+      "functions": [
+        {
+          "name": "Loader",
+          "params": [],
+          "exported": true,
+          "lineCount": 7
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "lucide-react",
+          "specifiers": [
+            "Loader2"
+          ]
+        }
+      ],
+      "exports": [
+        "Loader"
+      ],
+      "totalLines": 10,
+      "hasStructuralAnalysis": true
+    },
+    "apps/web/src/components/sign-in-form.tsx": {
+      "filePath": "apps/web/src/components/sign-in-form.tsx",
+      "contentHash": "0a5105c79459da59d1f8dae360bb9182d1ae0daa5c51e235d92953a80397171a",
+      "functions": [
+        {
+          "name": "SignInForm",
+          "params": [
+            "{ onSwitchToSignUp }"
+          ],
+          "exported": true,
+          "lineCount": 123
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@tanstack/react-form",
+          "specifiers": [
+            "useForm"
+          ]
+        },
+        {
+          "source": "@tanstack/react-router",
+          "specifiers": [
+            "useNavigate"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/ui/components/button",
+          "specifiers": [
+            "Button"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/ui/components/input",
+          "specifiers": [
+            "Input"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/ui/components/label",
+          "specifiers": [
+            "Label"
+          ]
+        },
+        {
+          "source": "sonner",
+          "specifiers": [
+            "toast"
+          ]
+        },
+        {
+          "source": "zod",
+          "specifiers": [
+            "z"
+          ]
+        },
+        {
+          "source": "@/lib/auth-client",
+          "specifiers": [
+            "authClient"
+          ]
+        },
+        {
+          "source": "./loader",
+          "specifiers": [
+            "Loader"
+          ]
+        }
+      ],
+      "exports": [
+        "SignInForm"
+      ],
+      "totalLines": 136,
+      "hasStructuralAnalysis": true
+    },
+    "apps/web/src/components/sign-up-form.tsx": {
+      "filePath": "apps/web/src/components/sign-up-form.tsx",
+      "contentHash": "09777afd7b952a0d64af7b4eb9e1d9d3e024fc6c914c78fd0d9ed3170ad5fd83",
+      "functions": [
+        {
+          "name": "SignUpForm",
+          "params": [
+            "{ onSwitchToSignIn }"
+          ],
+          "exported": true,
+          "lineCount": 148
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@tanstack/react-form",
+          "specifiers": [
+            "useForm"
+          ]
+        },
+        {
+          "source": "@tanstack/react-router",
+          "specifiers": [
+            "useNavigate"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/ui/components/button",
+          "specifiers": [
+            "Button"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/ui/components/input",
+          "specifiers": [
+            "Input"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/ui/components/label",
+          "specifiers": [
+            "Label"
+          ]
+        },
+        {
+          "source": "sonner",
+          "specifiers": [
+            "toast"
+          ]
+        },
+        {
+          "source": "zod",
+          "specifiers": [
+            "z"
+          ]
+        },
+        {
+          "source": "@/lib/auth-client",
+          "specifiers": [
+            "authClient"
+          ]
+        },
+        {
+          "source": "./loader",
+          "specifiers": [
+            "Loader"
+          ]
+        }
+      ],
+      "exports": [
+        "SignUpForm"
+      ],
+      "totalLines": 161,
+      "hasStructuralAnalysis": true
+    },
+    "apps/web/src/components/user-menu.tsx": {
+      "filePath": "apps/web/src/components/user-menu.tsx",
+      "contentHash": "737bdf2f08aca7751df601329e68d088a872ea629b00513c92b433f134fafdd1",
+      "functions": [
+        {
+          "name": "UserMenu",
+          "params": [],
+          "exported": true,
+          "lineCount": 47
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@tanstack/react-router",
+          "specifiers": [
+            "Link",
+            "useNavigate"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/ui/components/button",
+          "specifiers": [
+            "Button"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/ui/components/dropdown-menu",
+          "specifiers": [
+            "DropdownMenu",
+            "DropdownMenuContent",
+            "DropdownMenuGroup",
+            "DropdownMenuItem",
+            "DropdownMenuLabel",
+            "DropdownMenuSeparator",
+            "DropdownMenuTrigger"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/ui/components/skeleton",
+          "specifiers": [
+            "Skeleton"
+          ]
+        },
+        {
+          "source": "@/lib/auth-client",
+          "specifiers": [
+            "authClient"
+          ]
+        }
+      ],
+      "exports": [
+        "UserMenu"
+      ],
+      "totalLines": 63,
+      "hasStructuralAnalysis": true
+    },
+    "apps/web/src/functions/get-user.ts": {
+      "filePath": "apps/web/src/functions/get-user.ts",
+      "contentHash": "298a7a1e088af69e022565677ebc8b7087cd2db20ccbecb5c166ea667996110e",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@tanstack/react-start",
+          "specifiers": [
+            "createServerFn"
+          ]
+        },
+        {
+          "source": "@/middleware/auth",
+          "specifiers": [
+            "authMiddleware"
+          ]
+        }
+      ],
+      "exports": [
+        "getUser"
+      ],
+      "totalLines": 10,
+      "hasStructuralAnalysis": true
+    },
+    "apps/web/src/index.css": {
+      "filePath": "apps/web/src/index.css",
+      "contentHash": "48999d8c0505aec3f5786eb76feb1df0e08079b8342ac376f1a0db2bfe199b33",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 2,
+      "hasStructuralAnalysis": false
+    },
+    "apps/web/src/lib/auth-client.ts": {
+      "filePath": "apps/web/src/lib/auth-client.ts",
+      "contentHash": "3e94e24383ed71a0b6674993b00ee53e5792231e1a832567fb73b6cd7d5b3fdf",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "better-auth/react",
+          "specifiers": [
+            "createAuthClient"
+          ]
+        }
+      ],
+      "exports": [
+        "authClient"
+      ],
+      "totalLines": 4,
+      "hasStructuralAnalysis": true
+    },
+    "apps/web/src/middleware/auth.ts": {
+      "filePath": "apps/web/src/middleware/auth.ts",
+      "contentHash": "788ec671f40c56d37becef8f0d2f732ac93f7837151a46f2726387344ad0769f",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@tanstack/react-start",
+          "specifiers": [
+            "createMiddleware"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/auth",
+          "specifiers": [
+            "createAuth"
+          ]
+        }
+      ],
+      "exports": [
+        "authMiddleware"
+      ],
+      "totalLines": 12,
+      "hasStructuralAnalysis": true
+    },
+    "apps/web/src/router.tsx": {
+      "filePath": "apps/web/src/router.tsx",
+      "contentHash": "3ee3037294a7ad7b4f56f6fba35e9bf771d594b14104de4b77e290d000269d67",
+      "functions": [
+        {
+          "name": "getRouter",
+          "params": [],
+          "exported": true,
+          "lineCount": 19
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@tanstack/react-router",
+          "specifiers": [
+            "createTanStackRouter"
+          ]
+        },
+        {
+          "source": "@tanstack/react-router-ssr-query",
+          "specifiers": [
+            "setupRouterSsrQueryIntegration"
+          ]
+        },
+        {
+          "source": "./components/loader",
+          "specifiers": [
+            "Loader"
+          ]
+        },
+        {
+          "source": "./routeTree.gen",
+          "specifiers": [
+            "routeTree"
+          ]
+        },
+        {
+          "source": "./utils/orpc",
+          "specifiers": [
+            "createQueryClient",
+            "orpc"
+          ]
+        }
+      ],
+      "exports": [
+        "getRouter"
+      ],
+      "totalLines": 33,
+      "hasStructuralAnalysis": true
+    },
+    "apps/web/src/routes/__root.tsx": {
+      "filePath": "apps/web/src/routes/__root.tsx",
+      "contentHash": "b608933431761d4cee94df3fedf16e130108a6bb6dd98573d8ef148e8eb3cabd",
+      "functions": [
+        {
+          "name": "RootDocument",
+          "params": [],
+          "exported": false,
+          "lineCount": 19
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@tanstack/react-query",
+          "specifiers": [
+            "QueryClient"
+          ]
+        },
+        {
+          "source": "@tanstack/react-query-devtools",
+          "specifiers": [
+            "ReactQueryDevtools"
+          ]
+        },
+        {
+          "source": "@tanstack/react-router",
+          "specifiers": [
+            "HeadContent",
+            "Outlet",
+            "Scripts",
+            "createRootRouteWithContext"
+          ]
+        },
+        {
+          "source": "@tanstack/react-router-devtools",
+          "specifiers": [
+            "TanStackRouterDevtools"
+          ]
+        },
+        {
+          "source": "@tanstack/react-start",
+          "specifiers": [
+            "createMiddleware"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/ui/components/sonner",
+          "specifiers": [
+            "Toaster"
+          ]
+        },
+        {
+          "source": "evlog/nitro/v3",
+          "specifiers": [
+            "evlogErrorHandler"
+          ]
+        },
+        {
+          "source": "@/utils/orpc",
+          "specifiers": [
+            "orpc"
+          ]
+        },
+        {
+          "source": "../components/header",
+          "specifiers": [
+            "Header"
+          ]
+        },
+        {
+          "source": "../index.css?url",
+          "specifiers": [
+            "appCss"
+          ]
+        }
+      ],
+      "exports": [
+        "Route"
+      ],
+      "totalLines": 67,
+      "hasStructuralAnalysis": true
+    },
+    "apps/web/src/routes/_auth/dashboard.tsx": {
+      "filePath": "apps/web/src/routes/_auth/dashboard.tsx",
+      "contentHash": "2ee392107e41a9e0073858e93ad95f7bffdbb5cf8373c5b9ef3e6e64f437ff87",
+      "functions": [
+        {
+          "name": "RouteComponent",
+          "params": [],
+          "exported": false,
+          "lineCount": 13
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@tanstack/react-query",
+          "specifiers": [
+            "useQuery"
+          ]
+        },
+        {
+          "source": "@tanstack/react-router",
+          "specifiers": [
+            "createFileRoute"
+          ]
+        },
+        {
+          "source": "@/utils/orpc",
+          "specifiers": [
+            "orpc"
+          ]
+        }
+      ],
+      "exports": [
+        "Route"
+      ],
+      "totalLines": 23,
+      "hasStructuralAnalysis": true
+    },
+    "apps/web/src/routes/_auth/route.tsx": {
+      "filePath": "apps/web/src/routes/_auth/route.tsx",
+      "contentHash": "8814fedfda8c8f1048ae6d897846d345a6c8adf9d5ba4648bd67720ed6ce7bcb",
+      "functions": [
+        {
+          "name": "AuthLayout",
+          "params": [],
+          "exported": false,
+          "lineCount": 3
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@tanstack/react-router",
+          "specifiers": [
+            "Outlet",
+            "createFileRoute",
+            "redirect"
+          ]
+        },
+        {
+          "source": "@/functions/get-user",
+          "specifiers": [
+            "getUser"
+          ]
+        }
+      ],
+      "exports": [
+        "Route"
+      ],
+      "totalLines": 28,
+      "hasStructuralAnalysis": true
+    },
+    "apps/web/src/routes/api/auth/$.ts": {
+      "filePath": "apps/web/src/routes/api/auth/$.ts",
+      "contentHash": "f3bd66c4ae44d0d0431835556fffd119cf2dde6402d9b9eaae2cfba52995b695",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@tanstack/react-router",
+          "specifiers": [
+            "createFileRoute"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/auth",
+          "specifiers": [
+            "createAuth"
+          ]
+        }
+      ],
+      "exports": [
+        "Route"
+      ],
+      "totalLines": 18,
+      "hasStructuralAnalysis": true
+    },
+    "apps/web/src/routes/api/rpc/$.ts": {
+      "filePath": "apps/web/src/routes/api/rpc/$.ts",
+      "contentHash": "8c4ad82098ee03b3d435339c83f3245711092772b24e18c92f443e81ffbafb98",
+      "functions": [
+        {
+          "name": "handle",
+          "params": [
+            "{ request }"
+          ],
+          "exported": false,
+          "lineCount": 15
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@orpc/openapi/fetch",
+          "specifiers": [
+            "OpenAPIHandler"
+          ]
+        },
+        {
+          "source": "@orpc/openapi/plugins",
+          "specifiers": [
+            "OpenAPIReferencePlugin"
+          ]
+        },
+        {
+          "source": "@orpc/server",
+          "specifiers": [
+            "onError"
+          ]
+        },
+        {
+          "source": "@orpc/server/fetch",
+          "specifiers": [
+            "RPCHandler"
+          ]
+        },
+        {
+          "source": "@orpc/zod/zod4",
+          "specifiers": [
+            "ZodToJsonSchemaConverter"
+          ]
+        },
+        {
+          "source": "@tanstack/react-router",
+          "specifiers": [
+            "createFileRoute"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/api/context",
+          "specifiers": [
+            "createContext"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/api/routers/index",
+          "specifiers": [
+            "appRouter"
+          ]
+        }
+      ],
+      "exports": [
+        "Route"
+      ],
+      "totalLines": 59,
+      "hasStructuralAnalysis": true
+    },
+    "apps/web/src/routes/index.tsx": {
+      "filePath": "apps/web/src/routes/index.tsx",
+      "contentHash": "681de7fdc88a1856235ea1a68d236854f5e837641e187b55ffe5620d15137b49",
+      "functions": [
+        {
+          "name": "HomeComponent",
+          "params": [],
+          "exported": false,
+          "lineCount": 26
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@tanstack/react-query",
+          "specifiers": [
+            "useQuery"
+          ]
+        },
+        {
+          "source": "@tanstack/react-router",
+          "specifiers": [
+            "createFileRoute"
+          ]
+        },
+        {
+          "source": "@/utils/orpc",
+          "specifiers": [
+            "orpc"
+          ]
+        }
+      ],
+      "exports": [
+        "Route"
+      ],
+      "totalLines": 52,
+      "hasStructuralAnalysis": true
+    },
+    "apps/web/src/routes/login.tsx": {
+      "filePath": "apps/web/src/routes/login.tsx",
+      "contentHash": "6f1033883ec71e493d5ffd6d69dd257cd5405d055d66d2e8825874daf267fdba",
+      "functions": [
+        {
+          "name": "RouteComponent",
+          "params": [],
+          "exported": false,
+          "lineCount": 9
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@tanstack/react-router",
+          "specifiers": [
+            "createFileRoute"
+          ]
+        },
+        {
+          "source": "react",
+          "specifiers": [
+            "useState"
+          ]
+        },
+        {
+          "source": "@/components/sign-in-form",
+          "specifiers": [
+            "SignInForm"
+          ]
+        },
+        {
+          "source": "@/components/sign-up-form",
+          "specifiers": [
+            "SignUpForm"
+          ]
+        }
+      ],
+      "exports": [
+        "Route"
+      ],
+      "totalLines": 20,
+      "hasStructuralAnalysis": true
+    },
+    "apps/web/src/routes/todos.tsx": {
+      "filePath": "apps/web/src/routes/todos.tsx",
+      "contentHash": "a7aba6da1c58140e331f46ee4b3db0f0e30a7e8935dce9faf25b3f79f4876b7c",
+      "functions": [
+        {
+          "name": "TodosRoute",
+          "params": [],
+          "exported": false,
+          "lineCount": 105
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@tanstack/react-query",
+          "specifiers": [
+            "useMutation",
+            "useQuery"
+          ]
+        },
+        {
+          "source": "@tanstack/react-router",
+          "specifiers": [
+            "createFileRoute"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/ui/components/button",
+          "specifiers": [
+            "Button"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/ui/components/card",
+          "specifiers": [
+            "Card",
+            "CardContent",
+            "CardDescription",
+            "CardHeader",
+            "CardTitle"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/ui/components/checkbox",
+          "specifiers": [
+            "Checkbox"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/ui/components/input",
+          "specifiers": [
+            "Input"
+          ]
+        },
+        {
+          "source": "lucide-react",
+          "specifiers": [
+            "Loader2",
+            "Trash2"
+          ]
+        },
+        {
+          "source": "react",
+          "specifiers": [
+            "useState",
+            "FormEvent"
+          ]
+        },
+        {
+          "source": "@/utils/orpc",
+          "specifiers": [
+            "orpc"
+          ]
+        }
+      ],
+      "exports": [
+        "Route"
+      ],
+      "totalLines": 129,
+      "hasStructuralAnalysis": true
+    },
+    "apps/web/src/routeTree.gen.ts": {
+      "filePath": "apps/web/src/routeTree.gen.ts",
+      "contentHash": "d27fce4843468886a035f9ca7042a6a3178f77c4815faa726dba26fdc2195e25",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "./routes/__root",
+          "specifiers": [
+            "rootRouteImport"
+          ]
+        },
+        {
+          "source": "./routes/todos",
+          "specifiers": [
+            "TodosRouteImport"
+          ]
+        },
+        {
+          "source": "./routes/login",
+          "specifiers": [
+            "LoginRouteImport"
+          ]
+        },
+        {
+          "source": "./routes/_auth/route",
+          "specifiers": [
+            "AuthRouteRouteImport"
+          ]
+        },
+        {
+          "source": "./routes/index",
+          "specifiers": [
+            "IndexRouteImport"
+          ]
+        },
+        {
+          "source": "./routes/_auth/dashboard",
+          "specifiers": [
+            "AuthDashboardRouteImport"
+          ]
+        },
+        {
+          "source": "./routes/api/rpc/$",
+          "specifiers": [
+            "ApiRpcSplatRouteImport"
+          ]
+        },
+        {
+          "source": "./routes/api/auth/$",
+          "specifiers": [
+            "ApiAuthSplatRouteImport"
+          ]
+        },
+        {
+          "source": "./router.tsx",
+          "specifiers": [
+            "getRouter"
+          ]
+        },
+        {
+          "source": "@tanstack/react-start",
+          "specifiers": [
+            "createStart"
+          ]
+        }
+      ],
+      "exports": [
+        "routeTree"
+      ],
+      "totalLines": 198,
+      "hasStructuralAnalysis": true
+    },
+    "apps/web/src/utils/orpc.ts": {
+      "filePath": "apps/web/src/utils/orpc.ts",
+      "contentHash": "235a5cd1223efb6ee6565120cb0649d2185c3a5c9b3e515fcea13ef746bce95f",
+      "functions": [
+        {
+          "name": "createQueryClient",
+          "params": [],
+          "exported": true,
+          "lineCount": 17
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@orpc/client",
+          "specifiers": [
+            "createORPCClient"
+          ]
+        },
+        {
+          "source": "@orpc/client/fetch",
+          "specifiers": [
+            "RPCLink"
+          ]
+        },
+        {
+          "source": "@orpc/server",
+          "specifiers": [
+            "createRouterClient"
+          ]
+        },
+        {
+          "source": "@orpc/server",
+          "specifiers": [
+            "RouterClient"
+          ]
+        },
+        {
+          "source": "@orpc/tanstack-query",
+          "specifiers": [
+            "createTanstackQueryUtils"
+          ]
+        },
+        {
+          "source": "@tanstack/react-query",
+          "specifiers": [
+            "QueryCache",
+            "QueryClient"
+          ]
+        },
+        {
+          "source": "@tanstack/react-start",
+          "specifiers": [
+            "createIsomorphicFn"
+          ]
+        },
+        {
+          "source": "@tanstack/react-start/server",
+          "specifiers": [
+            "getRequest"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/api/context",
+          "specifiers": [
+            "createContext"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/api/routers/index",
+          "specifiers": [
+            "appRouter"
+          ]
+        },
+        {
+          "source": "sonner",
+          "specifiers": [
+            "toast"
+          ]
+        }
+      ],
+      "exports": [
+        "createQueryClient",
+        "client",
+        "orpc"
+      ],
+      "totalLines": 56,
+      "hasStructuralAnalysis": true
+    },
+    "apps/web/tsconfig.json": {
+      "filePath": "apps/web/tsconfig.json",
+      "contentHash": "ea5c12e783efbe13fcb0f7640124f76ead2dcb97d72f9dddc9d3627d8046acaf",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 28,
+      "hasStructuralAnalysis": true
+    },
+    "apps/web/vite.config.ts": {
+      "filePath": "apps/web/vite.config.ts",
+      "contentHash": "93a5555abe64ae49775c3c03a61e0fd8c33901cd45b53dcec44f393ed1c7c471",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@cloudflare/vite-plugin",
+          "specifiers": [
+            "cloudflare"
+          ]
+        },
+        {
+          "source": "@tailwindcss/vite",
+          "specifiers": [
+            "tailwindcss"
+          ]
+        },
+        {
+          "source": "@tanstack/react-start/plugin/vite",
+          "specifiers": [
+            "tanstackStart"
+          ]
+        },
+        {
+          "source": "@vitejs/plugin-react",
+          "specifiers": [
+            "viteReact"
+          ]
+        },
+        {
+          "source": "vite",
+          "specifiers": [
+            "defineConfig"
+          ]
+        }
+      ],
+      "exports": [],
+      "totalLines": 23,
+      "hasStructuralAnalysis": true
+    },
+    "apps/web/wrangler.jsonc": {
+      "filePath": "apps/web/wrangler.jsonc",
+      "contentHash": "8e2ffcfac50dc4115cbdb3dd346ec5fa62d775a55187c27f4f56175cfe53fa2f",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 21,
+      "hasStructuralAnalysis": true
+    },
+    "bts.jsonc": {
+      "filePath": "bts.jsonc",
+      "contentHash": "476f8638dea91756ea43b4db2d201b9947c9238fca4d8d23af3981d1a529711d",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 32,
+      "hasStructuralAnalysis": true
+    },
+    "opencode.json": {
+      "filePath": "opencode.json",
+      "contentHash": "65fd38fb569d287f09de95826adf00525aae197bc394a50f14be22a58e34b428",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 43,
+      "hasStructuralAnalysis": true
+    },
+    "package.json": {
+      "filePath": "package.json",
+      "contentHash": "e4acf7668b89f50f78a71b088054b7ed601588551763392d0fbdba02da287f6d",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 39,
+      "hasStructuralAnalysis": true
+    },
+    "packages/api/package.json": {
+      "filePath": "packages/api/package.json",
+      "contentHash": "c9dc787b0962351830dbc0b11ca57e6dd4f4a8ea5adfff3dd7615077948a7dc2",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 31,
+      "hasStructuralAnalysis": true
+    },
+    "packages/api/src/context.ts": {
+      "filePath": "packages/api/src/context.ts",
+      "contentHash": "39dd1e3149bb32860ab0a249ec14635bf7fc0ea954c6b7abdea76a0152f63867",
+      "functions": [
+        {
+          "name": "createContext",
+          "params": [
+            "{ req }"
+          ],
+          "exported": true,
+          "lineCount": 9
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@template-cloudflare/auth",
+          "specifiers": [
+            "createAuth"
+          ]
+        }
+      ],
+      "exports": [
+        "createContext"
+      ],
+      "totalLines": 14,
+      "hasStructuralAnalysis": true
+    },
+    "packages/api/src/index.ts": {
+      "filePath": "packages/api/src/index.ts",
+      "contentHash": "a3b6bdb461aa74b0500a0768cacdcec6afe412238dba9867e20e70cd06e93a1e",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@orpc/server",
+          "specifiers": [
+            "ORPCError",
+            "os"
+          ]
+        },
+        {
+          "source": "./context",
+          "specifiers": [
+            "Context"
+          ]
+        }
+      ],
+      "exports": [
+        "o",
+        "publicProcedure",
+        "protectedProcedure"
+      ],
+      "totalLines": 21,
+      "hasStructuralAnalysis": true
+    },
+    "packages/api/src/routers/index.ts": {
+      "filePath": "packages/api/src/routers/index.ts",
+      "contentHash": "63b475d22b625d086800ce858d26cd261849185142d1940c61f2db48720793a1",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@orpc/server",
+          "specifiers": [
+            "RouterClient"
+          ]
+        },
+        {
+          "source": "../index",
+          "specifiers": [
+            "protectedProcedure",
+            "publicProcedure"
+          ]
+        },
+        {
+          "source": "./todo",
+          "specifiers": [
+            "todoRouter"
+          ]
+        }
+      ],
+      "exports": [
+        "appRouter"
+      ],
+      "totalLines": 20,
+      "hasStructuralAnalysis": true
+    },
+    "packages/api/src/routers/todo.ts": {
+      "filePath": "packages/api/src/routers/todo.ts",
+      "contentHash": "30856014dc3ceee88406b0811d6e6ec2f5fea4e3c30a69b9a54b798e093e204b",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@template-cloudflare/db",
+          "specifiers": [
+            "createDb"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/db/schema/todo",
+          "specifiers": [
+            "todo"
+          ]
+        },
+        {
+          "source": "drizzle-orm",
+          "specifiers": [
+            "eq"
+          ]
+        },
+        {
+          "source": "zod",
+          "specifiers": [
+            "z"
+          ]
+        },
+        {
+          "source": "../index",
+          "specifiers": [
+            "publicProcedure"
+          ]
+        }
+      ],
+      "exports": [
+        "todoRouter"
+      ],
+      "totalLines": 35,
+      "hasStructuralAnalysis": true
+    },
+    "packages/api/tsconfig.json": {
+      "filePath": "packages/api/tsconfig.json",
+      "contentHash": "572262a9f8cf39e4f512f4b1a798cb4d5f4d2946691f97cf817a210aee26344f",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 11,
+      "hasStructuralAnalysis": true
+    },
+    "packages/auth/package.json": {
+      "filePath": "packages/auth/package.json",
+      "contentHash": "e6f046258bc56397c1bc49c28a249ac8d7c6f860be0164f8a28b16f0dcf5c5be",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 26,
+      "hasStructuralAnalysis": true
+    },
+    "packages/auth/src/index.ts": {
+      "filePath": "packages/auth/src/index.ts",
+      "contentHash": "b7aff6b0e5f95a96f358e86992faa6ed0337d726674d16b9b464a62cda1ff404",
+      "functions": [
+        {
+          "name": "resolveOrigin",
+          "params": [
+            "request"
+          ],
+          "returnType": "string | undefined",
+          "exported": false,
+          "lineCount": 10
+        },
+        {
+          "name": "createAuth",
+          "params": [
+            "request"
+          ],
+          "exported": true,
+          "lineCount": 27
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@better-auth/expo",
+          "specifiers": [
+            "expo"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/db",
+          "specifiers": [
+            "createDb"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/db/schema/auth",
+          "specifiers": [
+            "* as schema"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/env/server",
+          "specifiers": [
+            "env"
+          ]
+        },
+        {
+          "source": "better-auth",
+          "specifiers": [
+            "betterAuth"
+          ]
+        },
+        {
+          "source": "better-auth/adapters/drizzle",
+          "specifiers": [
+            "drizzleAdapter"
+          ]
+        },
+        {
+          "source": "better-auth/tanstack-start",
+          "specifiers": [
+            "tanstackStartCookies"
+          ]
+        }
+      ],
+      "exports": [
+        "createAuth"
+      ],
+      "totalLines": 65,
+      "hasStructuralAnalysis": true
+    },
+    "packages/auth/tsconfig.json": {
+      "filePath": "packages/auth/tsconfig.json",
+      "contentHash": "572262a9f8cf39e4f512f4b1a798cb4d5f4d2946691f97cf817a210aee26344f",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 11,
+      "hasStructuralAnalysis": true
+    },
+    "packages/config/package.json": {
+      "filePath": "packages/config/package.json",
+      "contentHash": "731b06c1dec1e3a498d69477f28d9d11a92f9a7188f751fb9b6e67b56c26b4e8",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 6,
+      "hasStructuralAnalysis": true
+    },
+    "packages/config/tsconfig.base.json": {
+      "filePath": "packages/config/tsconfig.base.json",
+      "contentHash": "93fe05fe89a19ca5fcd99bb07fc7395af3991956187e9b95ee881825800eca0c",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 23,
+      "hasStructuralAnalysis": true
+    },
+    "packages/db/drizzle.config.ts": {
+      "filePath": "packages/db/drizzle.config.ts",
+      "contentHash": "a812c9ac8c3a1d173ef2f163998c49eb07db69414f24cef6c59cb880dd77c781",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "dotenv",
+          "specifiers": [
+            "dotenv"
+          ]
+        },
+        {
+          "source": "drizzle-kit",
+          "specifiers": [
+            "defineConfig"
+          ]
+        }
+      ],
+      "exports": [],
+      "totalLines": 16,
+      "hasStructuralAnalysis": true
+    },
+    "packages/db/package.json": {
+      "filePath": "packages/db/package.json",
+      "contentHash": "60c0a3707a22ef9ae2c669df42f160b9327adc1a3b1fdea085a4cb04ce274c1f",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 31,
+      "hasStructuralAnalysis": true
+    },
+    "packages/db/src/index.ts": {
+      "filePath": "packages/db/src/index.ts",
+      "contentHash": "4aca6ec81be6bad43064fb8c783353006b803efa23873e2e465fe5d65fd7be53",
+      "functions": [
+        {
+          "name": "createDb",
+          "params": [],
+          "exported": true,
+          "lineCount": 6
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@neondatabase/serverless",
+          "specifiers": [
+            "Pool"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/env/server",
+          "specifiers": [
+            "env"
+          ]
+        },
+        {
+          "source": "drizzle-orm/neon-serverless",
+          "specifiers": [
+            "drizzle"
+          ]
+        },
+        {
+          "source": "./schema",
+          "specifiers": [
+            "* as schema"
+          ]
+        }
+      ],
+      "exports": [
+        "createDb"
+      ],
+      "totalLines": 13,
+      "hasStructuralAnalysis": true
+    },
+    "packages/db/src/schema/auth.ts": {
+      "filePath": "packages/db/src/schema/auth.ts",
+      "contentHash": "14f339c9188d06653ac820ed711f9b9725af1974141b0aaf0ad41efc8755681a",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "drizzle-orm",
+          "specifiers": [
+            "relations"
+          ]
+        },
+        {
+          "source": "drizzle-orm/pg-core",
+          "specifiers": [
+            "pgTable",
+            "text",
+            "timestamp",
+            "boolean",
+            "index"
+          ]
+        }
+      ],
+      "exports": [
+        "user",
+        "session",
+        "account",
+        "verification",
+        "userRelations",
+        "sessionRelations",
+        "accountRelations"
+      ],
+      "totalLines": 94,
+      "hasStructuralAnalysis": true
+    },
+    "packages/db/src/schema/index.ts": {
+      "filePath": "packages/db/src/schema/index.ts",
+      "contentHash": "14c2964bbb16a17c67b8d173e2f03052233eeecb8cc8189750c76ede1a1e9855",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 4,
+      "hasStructuralAnalysis": true
+    },
+    "packages/db/src/schema/todo.ts": {
+      "filePath": "packages/db/src/schema/todo.ts",
+      "contentHash": "6a947e20208bd85421f8fe051bf95a5993a556d2d19905d79a0de8814cb335b8",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "drizzle-orm/pg-core",
+          "specifiers": [
+            "pgTable",
+            "text",
+            "boolean",
+            "serial"
+          ]
+        }
+      ],
+      "exports": [
+        "todo"
+      ],
+      "totalLines": 8,
+      "hasStructuralAnalysis": true
+    },
+    "packages/db/tsconfig.json": {
+      "filePath": "packages/db/tsconfig.json",
+      "contentHash": "572262a9f8cf39e4f512f4b1a798cb4d5f4d2946691f97cf817a210aee26344f",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 11,
+      "hasStructuralAnalysis": true
+    },
+    "packages/env/env.d.ts": {
+      "filePath": "packages/env/env.d.ts",
+      "contentHash": "56f86af7fa32d98e66e0d218fb5f58fe1612f63c0a0f4b2b89affbc0abeae7f8",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 32,
+      "hasStructuralAnalysis": true
+    },
+    "packages/env/package.json": {
+      "filePath": "packages/env/package.json",
+      "contentHash": "a8afa214cc717f89db738dde5f906395419d6becf23fe31ddb31bf9a3bc46ec4",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 22,
+      "hasStructuralAnalysis": true
+    },
+    "packages/env/src/native.ts": {
+      "filePath": "packages/env/src/native.ts",
+      "contentHash": "6640da1bcbc91a3c29109f5eb1e19f2c74df34c6a5baf8d4e3402d318b53b594",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@t3-oss/env-core",
+          "specifiers": [
+            "createEnv"
+          ]
+        },
+        {
+          "source": "zod",
+          "specifiers": [
+            "z"
+          ]
+        }
+      ],
+      "exports": [
+        "env"
+      ],
+      "totalLines": 12,
+      "hasStructuralAnalysis": true
+    },
+    "packages/env/src/server.ts": {
+      "filePath": "packages/env/src/server.ts",
+      "contentHash": "17ceae625f664651a9e74a28f9dbd783dc7bb0e151a15c682b4cf6886032a7a8",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [
+        "env"
+      ],
+      "totalLines": 6,
+      "hasStructuralAnalysis": true
+    },
+    "packages/env/src/web.ts": {
+      "filePath": "packages/env/src/web.ts",
+      "contentHash": "9119de7efec7f240acc5906ef59533123af46b4c032e6830008425f1307dd5bd",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@t3-oss/env-core",
+          "specifiers": [
+            "createEnv"
+          ]
+        },
+        {
+          "source": "zod",
+          "specifiers": [
+            "z"
+          ]
+        }
+      ],
+      "exports": [
+        "env"
+      ],
+      "totalLines": 10,
+      "hasStructuralAnalysis": true
+    },
+    "packages/env/tsconfig.json": {
+      "filePath": "packages/env/tsconfig.json",
+      "contentHash": "68777bb453631c5187cce9f44e346e97333cf3d609a22630e15c3811313f5fde",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 4,
+      "hasStructuralAnalysis": true
+    },
+    "packages/ui/components.json": {
+      "filePath": "packages/ui/components.json",
+      "contentHash": "f5b7734840f2c1a61fa3436d076bd19b04f8eab033285f28b96a4600135c1f94",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 25,
+      "hasStructuralAnalysis": true
+    },
+    "packages/ui/package.json": {
+      "filePath": "packages/ui/package.json",
+      "contentHash": "194abbd230c49433aff028c48969a8de9b5153390e2a97491b5ea31671ff8e4d",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 47,
+      "hasStructuralAnalysis": true
+    },
+    "packages/ui/postcss.config.mjs": {
+      "filePath": "packages/ui/postcss.config.mjs",
+      "contentHash": "5b0bc4c78be977cd81f947fb5563aaa7cc6d451e6f1c53a3260b7656a7144d20",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 6,
+      "hasStructuralAnalysis": true
+    },
+    "packages/ui/src/components/button.tsx": {
+      "filePath": "packages/ui/src/components/button.tsx",
+      "contentHash": "4b6ca7d71a5a18a96b2fc4378952cb067b679929fad023ad736e9c71aa960490",
+      "functions": [
+        {
+          "name": "Button",
+          "params": [
+            "{\n  className,\n  variant = \"default\",\n  size = \"default\",\n  ...props\n}"
+          ],
+          "exported": true,
+          "lineCount": 14
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@base-ui/react/button",
+          "specifiers": [
+            "ButtonPrimitive"
+          ]
+        },
+        {
+          "source": "class-variance-authority",
+          "specifiers": [
+            "cva",
+            "VariantProps"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/ui/lib/utils",
+          "specifiers": [
+            "cn"
+          ]
+        }
+      ],
+      "exports": [
+        "Button",
+        "buttonVariants"
+      ],
+      "totalLines": 59,
+      "hasStructuralAnalysis": true
+    },
+    "packages/ui/src/components/card.tsx": {
+      "filePath": "packages/ui/src/components/card.tsx",
+      "contentHash": "0951f2c9580992d490ee4c60644ee5f75c3560dc2206fbc2a9aa4095dedd24ee",
+      "functions": [
+        {
+          "name": "Card",
+          "params": [
+            "{\n  className,\n  size = \"default\",\n  ...props\n}"
+          ],
+          "exported": true,
+          "lineCount": 17
+        },
+        {
+          "name": "CardHeader",
+          "params": [
+            "{ className, ...props }"
+          ],
+          "exported": true,
+          "lineCount": 12
+        },
+        {
+          "name": "CardTitle",
+          "params": [
+            "{ className, ...props }"
+          ],
+          "exported": true,
+          "lineCount": 12
+        },
+        {
+          "name": "CardDescription",
+          "params": [
+            "{ className, ...props }"
+          ],
+          "exported": true,
+          "lineCount": 9
+        },
+        {
+          "name": "CardAction",
+          "params": [
+            "{ className, ...props }"
+          ],
+          "exported": true,
+          "lineCount": 12
+        },
+        {
+          "name": "CardContent",
+          "params": [
+            "{ className, ...props }"
+          ],
+          "exported": true,
+          "lineCount": 9
+        },
+        {
+          "name": "CardFooter",
+          "params": [
+            "{ className, ...props }"
+          ],
+          "exported": true,
+          "lineCount": 12
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "react",
+          "specifiers": [
+            "* as React"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/ui/lib/utils",
+          "specifiers": [
+            "cn"
+          ]
+        }
+      ],
+      "exports": [
+        "Card",
+        "CardHeader",
+        "CardFooter",
+        "CardTitle",
+        "CardAction",
+        "CardDescription",
+        "CardContent"
+      ],
+      "totalLines": 104,
+      "hasStructuralAnalysis": true
+    },
+    "packages/ui/src/components/checkbox.tsx": {
+      "filePath": "packages/ui/src/components/checkbox.tsx",
+      "contentHash": "435e894c23ffb03ac6df4f63769156da749316e0029165bbe639ef22fb4a76cf",
+      "functions": [
+        {
+          "name": "Checkbox",
+          "params": [
+            "{ className, ...props }"
+          ],
+          "exported": true,
+          "lineCount": 20
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@base-ui/react/checkbox",
+          "specifiers": [
+            "CheckboxPrimitive"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/ui/lib/utils",
+          "specifiers": [
+            "cn"
+          ]
+        },
+        {
+          "source": "lucide-react",
+          "specifiers": [
+            "CheckIcon"
+          ]
+        }
+      ],
+      "exports": [
+        "Checkbox"
+      ],
+      "totalLines": 30,
+      "hasStructuralAnalysis": true
+    },
+    "packages/ui/src/components/dropdown-menu.tsx": {
+      "filePath": "packages/ui/src/components/dropdown-menu.tsx",
+      "contentHash": "f830af1f76856656448a61b0cddb14ab20a13a19f692ab0603f82d1a086870aa",
+      "functions": [
+        {
+          "name": "DropdownMenu",
+          "params": [
+            "{ ...props }"
+          ],
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "DropdownMenuPortal",
+          "params": [
+            "{ ...props }"
+          ],
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "DropdownMenuTrigger",
+          "params": [
+            "{ ...props }"
+          ],
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "DropdownMenuContent",
+          "params": [
+            "{\n  align = \"start\",\n  alignOffset = 0,\n  side = \"bottom\",\n  sideOffset = 4,\n  className,\n  ...props\n}"
+          ],
+          "exported": true,
+          "lineCount": 30
+        },
+        {
+          "name": "DropdownMenuGroup",
+          "params": [
+            "{ ...props }"
+          ],
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "DropdownMenuLabel",
+          "params": [
+            "{\n  className,\n  inset,\n  ...props\n}"
+          ],
+          "exported": true,
+          "lineCount": 19
+        },
+        {
+          "name": "DropdownMenuItem",
+          "params": [
+            "{\n  className,\n  inset,\n  variant = \"default\",\n  ...props\n}"
+          ],
+          "exported": true,
+          "lineCount": 22
+        },
+        {
+          "name": "DropdownMenuSub",
+          "params": [
+            "{ ...props }"
+          ],
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "DropdownMenuSubTrigger",
+          "params": [
+            "{\n  className,\n  inset,\n  children,\n  ...props\n}"
+          ],
+          "exported": true,
+          "lineCount": 23
+        },
+        {
+          "name": "DropdownMenuSubContent",
+          "params": [
+            "{\n  align = \"start\",\n  alignOffset = -3,\n  side = \"right\",\n  sideOffset = 0,\n  className,\n  ...props\n}"
+          ],
+          "exported": true,
+          "lineCount": 20
+        },
+        {
+          "name": "DropdownMenuCheckboxItem",
+          "params": [
+            "{\n  className,\n  children,\n  checked,\n  inset,\n  ...props\n}"
+          ],
+          "exported": true,
+          "lineCount": 33
+        },
+        {
+          "name": "DropdownMenuRadioGroup",
+          "params": [
+            "{ ...props }"
+          ],
+          "exported": true,
+          "lineCount": 8
+        },
+        {
+          "name": "DropdownMenuRadioItem",
+          "params": [
+            "{\n  className,\n  children,\n  inset,\n  ...props\n}"
+          ],
+          "exported": true,
+          "lineCount": 31
+        },
+        {
+          "name": "DropdownMenuSeparator",
+          "params": [
+            "{\n  className,\n  ...props\n}"
+          ],
+          "exported": true,
+          "lineCount": 12
+        },
+        {
+          "name": "DropdownMenuShortcut",
+          "params": [
+            "{\n  className,\n  ...props\n}"
+          ],
+          "exported": true,
+          "lineCount": 15
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "react",
+          "specifiers": [
+            "* as React"
+          ]
+        },
+        {
+          "source": "@base-ui/react/menu",
+          "specifiers": [
+            "MenuPrimitive"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/ui/lib/utils",
+          "specifiers": [
+            "cn"
+          ]
+        },
+        {
+          "source": "lucide-react",
+          "specifiers": [
+            "ChevronRightIcon",
+            "CheckIcon"
+          ]
+        }
+      ],
+      "exports": [
+        "DropdownMenu",
+        "DropdownMenuPortal",
+        "DropdownMenuTrigger",
+        "DropdownMenuContent",
+        "DropdownMenuGroup",
+        "DropdownMenuLabel",
+        "DropdownMenuItem",
+        "DropdownMenuCheckboxItem",
+        "DropdownMenuRadioGroup",
+        "DropdownMenuRadioItem",
+        "DropdownMenuSeparator",
+        "DropdownMenuShortcut",
+        "DropdownMenuSub",
+        "DropdownMenuSubTrigger",
+        "DropdownMenuSubContent"
+      ],
+      "totalLines": 267,
+      "hasStructuralAnalysis": true
+    },
+    "packages/ui/src/components/input.tsx": {
+      "filePath": "packages/ui/src/components/input.tsx",
+      "contentHash": "0b7e467193ed8d7042a0e504457cb24c87e84c04d2d1f57aaac52e08870feb37",
+      "functions": [
+        {
+          "name": "Input",
+          "params": [
+            "{ className, type, ...props }"
+          ],
+          "exported": true,
+          "lineCount": 13
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "react",
+          "specifiers": [
+            "* as React"
+          ]
+        },
+        {
+          "source": "@base-ui/react/input",
+          "specifiers": [
+            "InputPrimitive"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/ui/lib/utils",
+          "specifiers": [
+            "cn"
+          ]
+        }
+      ],
+      "exports": [
+        "Input"
+      ],
+      "totalLines": 21,
+      "hasStructuralAnalysis": true
+    },
+    "packages/ui/src/components/label.tsx": {
+      "filePath": "packages/ui/src/components/label.tsx",
+      "contentHash": "08c562bb8237b4663d151d2866b0e7660ce953e716132c7ee515c4272ab7dc72",
+      "functions": [
+        {
+          "name": "Label",
+          "params": [
+            "{ className, ...props }"
+          ],
+          "exported": true,
+          "lineCount": 12
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "react",
+          "specifiers": [
+            "* as React"
+          ]
+        },
+        {
+          "source": "@template-cloudflare/ui/lib/utils",
+          "specifiers": [
+            "cn"
+          ]
+        }
+      ],
+      "exports": [
+        "Label"
+      ],
+      "totalLines": 21,
+      "hasStructuralAnalysis": true
+    },
+    "packages/ui/src/components/skeleton.tsx": {
+      "filePath": "packages/ui/src/components/skeleton.tsx",
+      "contentHash": "8d7770525a40daf84381c7c39b0506e2b2e89cca1ac0e7c0ffa3ab4c9a039fd4",
+      "functions": [
+        {
+          "name": "Skeleton",
+          "params": [
+            "{ className, ...props }"
+          ],
+          "exported": true,
+          "lineCount": 9
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@template-cloudflare/ui/lib/utils",
+          "specifiers": [
+            "cn"
+          ]
+        }
+      ],
+      "exports": [
+        "Skeleton"
+      ],
+      "totalLines": 14,
+      "hasStructuralAnalysis": true
+    },
+    "packages/ui/src/components/sonner.tsx": {
+      "filePath": "packages/ui/src/components/sonner.tsx",
+      "contentHash": "2dd975ad2170ba2570b00e58713dcbda90f26a7fffdaceb1ef7255f450c2d2a6",
+      "functions": [
+        {
+          "name": "Toaster",
+          "params": [
+            "{ ...props }"
+          ],
+          "exported": true,
+          "lineCount": 41
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "next-themes",
+          "specifiers": [
+            "useTheme"
+          ]
+        },
+        {
+          "source": "sonner",
+          "specifiers": [
+            "Sonner",
+            "ToasterProps"
+          ]
+        },
+        {
+          "source": "lucide-react",
+          "specifiers": [
+            "CircleCheckIcon",
+            "InfoIcon",
+            "TriangleAlertIcon",
+            "OctagonXIcon",
+            "Loader2Icon"
+          ]
+        }
+      ],
+      "exports": [
+        "Toaster"
+      ],
+      "totalLines": 50,
+      "hasStructuralAnalysis": true
+    },
+    "packages/ui/src/hooks/.gitkeep": {
+      "filePath": "packages/ui/src/hooks/.gitkeep",
+      "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 1,
+      "hasStructuralAnalysis": false
+    },
+    "packages/ui/src/lib/utils.ts": {
+      "filePath": "packages/ui/src/lib/utils.ts",
+      "contentHash": "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27",
+      "functions": [
+        {
+          "name": "cn",
+          "params": [
+            "...inputs"
+          ],
+          "exported": true,
+          "lineCount": 3
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "clsx",
+          "specifiers": [
+            "clsx",
+            "ClassValue"
+          ]
+        },
+        {
+          "source": "tailwind-merge",
+          "specifiers": [
+            "twMerge"
+          ]
+        }
+      ],
+      "exports": [
+        "cn"
+      ],
+      "totalLines": 7,
+      "hasStructuralAnalysis": true
+    },
+    "packages/ui/src/styles/globals.css": {
+      "filePath": "packages/ui/src/styles/globals.css",
+      "contentHash": "0e4b8743443f36607020e3a74ed7e1c1667f21a41e10ff7803334bd78a133e11",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 133,
+      "hasStructuralAnalysis": false
+    },
+    "packages/ui/tsconfig.json": {
+      "filePath": "packages/ui/tsconfig.json",
+      "contentHash": "eeaf4b38e26cab3c8521b81ffe6b9ddea3a3d1c2fa1827ad9d90718049da8d12",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 14,
+      "hasStructuralAnalysis": true
+    },
+    "pnpm-workspace.yaml": {
+      "filePath": "pnpm-workspace.yaml",
+      "contentHash": "c7a6aa4c9dcf251f7434758f47ec2c2dad7e2285f9eb4d554ee6385ac56367c8",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 77,
+      "hasStructuralAnalysis": true
+    },
+    "README.md": {
+      "filePath": "README.md",
+      "contentHash": "71f014bfaef3d9399c965a97a3a4b5629897f78debaf68ec2963e8a3adff8d3f",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 378,
+      "hasStructuralAnalysis": true
+    },
+    "tsconfig.json": {
+      "filePath": "tsconfig.json",
+      "contentHash": "68777bb453631c5187cce9f44e346e97333cf3d609a22630e15c3811313f5fde",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 4,
+      "hasStructuralAnalysis": true
+    },
+    "turbo.json": {
+      "filePath": "turbo.json",
+      "contentHash": "672dd03d9fb6b8db9163b8dd7f1fcf496ca714eccb272000c508d214ff2bcb4b",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 39,
+      "hasStructuralAnalysis": true
+    }
+  }
+}

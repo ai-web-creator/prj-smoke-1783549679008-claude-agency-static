@@ -1,0 +1,17 @@
+{
+  "name": "@template-cloudflare/project-setup-cli",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One-time post-clone wizard: rename project, create envs, provision DB, set CI secrets.",
+  "bin": {
+    "project-setup": "./src/index.mjs"
+  },
+  "scripts": {
+    "setup": "node src/index.mjs"
+  },
+  "dependencies": {
+    "@clack/prompts": "1.6.0",
+    "neon-new": "0.14.0"
+  }
+}

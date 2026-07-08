@@ -1,0 +1,25 @@
+{
+  "name": "@template-cloudflare/auth",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@better-auth/expo": "catalog:",
+    "@template-cloudflare/db": "workspace:*",
+    "@template-cloudflare/env": "workspace:*",
+    "better-auth": "catalog:",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@template-cloudflare/config": "workspace:*",
+    "typescript": "catalog:"
+  }
+}
